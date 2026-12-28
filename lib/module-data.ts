@@ -1,12 +1,13 @@
 import type { ModuleRow } from '../components/module-page';
-const green='bg-emerald-50 text-emerald-700', blue='bg-blue-50 text-blue-700', amber='bg-amber-50 text-amber-700', slate='bg-slate-100 text-slate-600';
-export const requests: ModuleRow[]=[{code:'REQ-2026-00128',title:'Kertas A4 80gsm',meta:'Cabang Banjarbaru · 100 rim',status:'Menunggu persetujuan',tone:amber},{code:'REQ-2026-00127',title:'Toner Printer',meta:'HO · 4 unit',status:'Disetujui',tone:green},{code:'REQ-2026-00126',title:'Air Mineral',meta:'Cabang Banjarmasin · 20 dus',status:'Diproses',tone:blue}];
-export const suppliers: ModuleRow[]=[{code:'SUP-001',title:'PT Sumber Kertas',meta:'supplier@kertas.co.id · Aktif',status:'Aktif',tone:green},{code:'SUP-002',title:'CV Berkah Pangan',meta:'Banjarmasin · 18 transaksi',status:'Aktif',tone:green},{code:'SUP-003',title:'PT Kemasindo Jaya',meta:'Samarinda · 9 transaksi',status:'Aktif',tone:green}];
-export const purchaseOrders: ModuleRow[]=[{code:'PO-2026-00124',title:'PT Sumber Kertas',meta:'12 Des 2026 · Rp 18.750.000',status:'Diterima sebagian',tone:blue},{code:'PO-2026-00123',title:'CV Berkah Pangan',meta:'11 Des 2026 · Rp 42.300.000',status:'Menunggu barang',tone:amber},{code:'PO-2026-00122',title:'PT Sinar Bersih',meta:'09 Des 2026 · Rp 9.850.000',status:'Selesai',tone:green}];
-export const receipts: ModuleRow[]=[{code:'GR-2026-00086',title:'PO-2026-00124',meta:'PT Sumber Kertas · 80/100 rim',status:'Diterima sebagian',tone:blue},{code:'GR-2026-00085',title:'PO-2026-00122',meta:'PT Sinar Bersih · 100%',status:'Selesai',tone:green}];
-export const inventory: ModuleRow[]=[{code:'ITM-001',title:'Kertas A4 80gsm',meta:'Gudang Pusat · 30 rim tersedia',status:'Stok minimum',tone:amber},{code:'ITM-002',title:'Toner HP 136A',meta:'Gudang Pusat · 18 unit tersedia',status:'Aman',tone:green},{code:'ITM-003',title:'Air Mineral 600ml',meta:'Gudang Pusat · 240 dus tersedia',status:'Aman',tone:green}];
-export const deliveries: ModuleRow[]=[{code:'DLV-2026-00042',title:'Cabang Banjarbaru',meta:'JNE Trucking · Resi JNT-8892',status:'Dalam pengiriman',tone:blue},{code:'DLV-2026-00041',title:'HO Banjarmasin',meta:'Pengambilan langsung · 14 Des',status:'Siap diambil',tone:amber},{code:'DLV-2026-00040',title:'Cabang Sampit',meta:'Ekspedisi internal · 12 Des',status:'Diterima',tone:green}];
-export const assets: ModuleRow[]=[{code:'AST-IT-0001',title:'Laptop Lenovo ThinkPad',meta:'Cabang Banjarmasin · SN-88321',status:'Digunakan',tone:blue},{code:'AST-IT-0002',title:'Printer Epson L3210',meta:'HO · SN-11982',status:'Tersedia',tone:green},{code:'AST-OP-0003',title:'UPS APC 1200VA',meta:'Cabang Banjarbaru · perbaikan',status:'Dalam perbaikan',tone:amber}];
-export const repairs: ModuleRow[]=[{code:'DMG-2026-00012',title:'Printer Epson L3210',meta:'Cabang Banjarbaru · Kerusakan sedang',status:'Menunggu pemeriksaan',tone:amber},{code:'DMG-2026-00011',title:'Laptop Lenovo',meta:'HO · Penggantian keyboard',status:'Dalam perbaikan',tone:blue}];
-export const reports: ModuleRow[]=[{code:'RPT-001',title:'Laporan Pembelian Desember',meta:'01–14 Des 2026 · 24 transaksi',status:'Tersedia',tone:green},{code:'RPT-002',title:'Laporan Stok Gudang',meta:'Snapshot 14 Des 2026',status:'Tersedia',tone:green},{code:'RPT-003',title:'Laporan Aset Cabang',meta:'Seluruh cabang · 286 aset',status:'Tersedia',tone:green}];
-export const settings: ModuleRow[]=[{code:'SET-001',title:'Pengguna dan Role',meta:'24 pengguna aktif',status:'Dikonfigurasi',tone:green},{code:'SET-002',title:'Cabang dan Departemen',meta:'8 cabang · 12 departemen',status:'Dikonfigurasi',tone:green},{code:'SET-003',title:'Konfigurasi Notifikasi',meta:'Email dan aplikasi',status:'Dikonfigurasi',tone:green}];
+
+// Data transaksi tidak di-hardcode. Semua modul transaksi mengambil data dari Supabase.
+export const requests: ModuleRow[] = [];
+export const suppliers: ModuleRow[] = [];
+export const purchaseOrders: ModuleRow[] = [];
+export const receipts: ModuleRow[] = [];
+export const inventory: ModuleRow[] = [];
+export const deliveries: ModuleRow[] = [];
+export const assets: ModuleRow[] = [];
+export const repairs: ModuleRow[] = [];
+export const reports: ModuleRow[] = [];
+export const settings: ModuleRow[] = [];
