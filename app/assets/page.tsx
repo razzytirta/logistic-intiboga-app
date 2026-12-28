@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { assets } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Inventaris Aset" description="Kelola aset perusahaan, penanggung jawab, lokasi, dan riwayat perawatan." action="Tambah Aset" rows={assets}/>}

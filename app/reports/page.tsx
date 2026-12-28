@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { reports } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Laporan" description="Akses laporan pembelian, stok, distribusi, aset, dan aktivitas." action="Buat Laporan" rows={reports}/>}

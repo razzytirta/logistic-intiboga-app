@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { suppliers } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Supplier" description="Kelola master supplier dan riwayat transaksi pembelian." action="Tambah Supplier" rows={suppliers}/>}

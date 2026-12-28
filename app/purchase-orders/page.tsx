@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { purchaseOrders } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Purchase Order" description="Buat dan pantau purchase order melalui procurement terpusat." action="Buat Purchase Order" rows={purchaseOrders}/>}

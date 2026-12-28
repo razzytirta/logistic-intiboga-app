@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { repairs } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Barang Rusak & Perbaikan" description="Pantau laporan kerusakan, perbaikan, dan penggantian barang." action="Lapor Kerusakan" rows={repairs}/>}

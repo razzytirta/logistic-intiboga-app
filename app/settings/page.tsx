@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { settings } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Pengaturan" description="Kelola pengguna, role, cabang, departemen, dan konfigurasi sistem." action="Tambah Konfigurasi" rows={settings}/>}

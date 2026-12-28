@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { deliveries } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Distribusi & Pengiriman" description="Kelola pengiriman barang dari Gudang Pusat ke HO dan cabang." action="Buat Pengiriman" rows={deliveries}/>}

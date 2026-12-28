@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { requests } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Permintaan Barang" description="Kelola pengajuan kebutuhan barang dari HO dan seluruh cabang." action="Buat Permintaan" rows={requests}/>}

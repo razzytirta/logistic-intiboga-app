@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { receipts } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Penerimaan Barang" description="Catat penerimaan aktual, partial receiving, dan barang rusak." action="Catat Penerimaan" rows={receipts}/>}

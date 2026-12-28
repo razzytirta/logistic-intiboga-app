@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; import { inventory } from '../../lib/module-data'; export default function Page(){return <ModulePage title="Persediaan" description="Pantau stok tersedia, stok minimum, stok rusak, dan mutasi gudang." action="Penyesuaian Stok" rows={inventory}/>}
