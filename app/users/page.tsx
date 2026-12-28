@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; export default function UsersPage(){return <ModulePage title="Pengguna & Role" description="Kelola akun pengguna, role, dan permission aplikasi." action="Tambah Pengguna" rows={[]} columns={['ID Karyawan','Nama Pengguna','Role','Status']}/>}

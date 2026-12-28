@@ -1,0 +1,1 @@
+import { ModulePage } from '../../../components/module-page'; export default function SystemSettingsPage(){return <ModulePage title="Konfigurasi Sistem" description="Kelola pengaturan nomor dokumen dan preferensi aplikasi." action="Tambah Konfigurasi" rows={[]} columns={['Kode','Nama Konfigurasi','Nilai','Status']}/>}

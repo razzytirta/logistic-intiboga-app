@@ -1,0 +1,1 @@
+import { ModulePage } from '../../components/module-page'; export default function DepartmentsPage(){return <ModulePage title="Departemen" description="Kelola departemen dan struktur organisasi perusahaan." action="Tambah Departemen" rows={[]} columns={['Kode','Nama Departemen','Kepala Departemen','Status']}/>}
